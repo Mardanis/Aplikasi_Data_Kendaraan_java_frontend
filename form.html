@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Kendaraan</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="container mt-4">
+
+<h3>Form Kendaraan</h3>
+
+<form id="kendaraanForm">
+    <div class="mb-2">
+        <label>Nomor Registrasi</label>
+        <input type="text" id="nomorRegistrasi" class="form-control">
+    </div>
+
+    <div class="mb-2">
+        <label>Nama Pemilik</label>
+        <input type="text" id="namaPemilik" class="form-control" required>
+    </div>
+
+    <div class="mb-2">
+        <label>Alamat</label>
+        <textarea id="alamat" class="form-control"></textarea>
+    </div>
+
+    <div class="mb-2">
+        <label>Merk Kendaraan</label>
+        <input type="text" id="merkKendaraan" class="form-control">
+    </div>
+
+    <div class="mb-2">
+        <label>Tahun Pembuatan</label>
+        <input type="number" id="tahunPembuatan" class="form-control">
+    </div>
+
+    <div class="mb-2">
+        <label>Kapasitas Silinder</label>
+        <input type="number" id="kapasitasSilinder" class="form-control">
+    </div>
+
+    <div class="mb-2">
+        <label>Warna Kendaraan</label>
+        <input type="text" id="warnaKendaraan" class="form-control">
+    </div>
+
+    <div class="mb-2">
+        <label>Bahan Bakar</label>
+        <select id="bahanBakar" class="form-control">
+            <option>Bensin</option>
+            <option>Solar</option>
+            <option>Listrik</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-success">Simpan</button>
+    <button type="button" onclick="back()" class="btn btn-secondary">Batal</button>
+</form>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>
